@@ -1,7 +1,7 @@
 import { useState, useRef, useEffect } from 'react'
 import './Home.css'
 import '../prepare/Prepare.css'
-import { DURATIONS, DIFFICULTIES, CATEGORIES, TOPICS } from './constants'
+import { DIFFICULTIES, CATEGORIES, TOPICS } from './constants'
 
 // Generic dropdown component
 function Dropdown({ value, options, onChange }) {
