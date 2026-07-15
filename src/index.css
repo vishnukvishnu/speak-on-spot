@@ -4,9 +4,32 @@
   padding: 0;
 }
 
+html {
+  /* Prevent font size inflation on mobile (iOS Safari) */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
 body {
   font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
   background: #f0f6f5;
   color: #1a3a35;
   -webkit-font-smoothing: antialiased;
+  /* Prevent horizontal scroll on small screens */
+  overflow-x: hidden;
+}
+
+/* Ensure buttons/inputs inherit font and are touch-friendly */
+button, input, textarea, select {
+  font-family: inherit;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  touch-action: manipulation;
+}
+
+img, svg {
+  max-width: 100%;
+  height: auto;
 }

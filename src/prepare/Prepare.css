@@ -68,6 +68,9 @@
   display: flex;
   align-items: center;
   gap: 0.4rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  text-align: center;
 }
 
 .prepare-category-badge {
@@ -234,4 +237,63 @@
 
 .btn-start-now:hover {
   background: #2e8070;
+}
+
+/* ══════════════════════════════════════════════════════════
+   RESPONSIVE BREAKPOINTS
+   ══════════════════════════════════════════════════════════ */
+
+/* ── Tablet (≤768px) ─────────────────────────────────────── */
+@media (max-width: 768px) {
+  .prepare-main {
+    padding: 3rem 1.25rem 4rem;
+  }
+
+  .prepare-topic {
+    font-size: 1.65rem;
+  }
+
+  .countdown-number {
+    font-size: 5.5rem;
+  }
+
+  .prepare-cards {
+    flex-direction: column;
+  }
+}
+
+/* ── Mobile (≤480px) ─────────────────────────────────────── */
+@media (max-width: 480px) {
+  .prepare-main {
+    padding: 2rem 1rem 3rem;
+  }
+
+  .prepare-back {
+    margin-bottom: 1.75rem;
+  }
+
+  .prepare-topic {
+    font-size: 1.3rem;
+    margin-bottom: 2rem;
+  }
+
+  .countdown-number {
+    font-size: 4rem;
+  }
+
+  .countdown-zero {
+    font-size: 3.25rem;
+  }
+
+  .prepare-help {
+    bottom: 1.5rem;
+    right: 1rem;
+    width: 32px;
+    height: 32px;
+  }
+
+  .btn-start-now {
+    font-size: 0.98rem;
+    padding: 0.9rem;
+  }
 }
