@@ -1,0 +1,205 @@
+/* ── Root ────────────────────────────────────────────────── */
+.session-root {
+  min-height: 100vh;
+  background: #f0f6f5;
+  display: flex;
+  flex-direction: column;
+  font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+  position: relative;
+}
+
+/* ── Progress bar ────────────────────────────────────────── */
+.session-progress-track {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: transparent;
+  z-index: 50;
+}
+
+.session-progress-bar {
+  height: 100%;
+  background: #3d9e8c;
+  transition: width 1s linear;
+}
+
+/* ── Floating help ───────────────────────────────────────── */
+.session-help {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #b8d8d4;
+  background: #ffffff;
+  color: #2a6b62;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.session-help:hover {
+  background: #cceae5;
+}
+
+/* ── Main centred content ────────────────────────────────── */
+.session-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1.5rem;
+  gap: 2rem;
+}
+
+/* ── Topic text ──────────────────────────────────────────── */
+.session-topic {
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: #1a3a35;
+  text-align: center;
+  line-height: 1.4;
+  max-width: 620px;
+  margin: 0;
+}
+
+/* ── Timer ───────────────────────────────────────────────── */
+.timer-ring-wrap {
+  position: relative;
+  width: 420px;
+  height: 420px;
+  margin: 2rem auto;
+}
+
+.timer-svg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(-90deg);
+}
+
+.timer-track {
+  fill: none;
+  stroke: #e0e0e0;
+  stroke-width: 12;
+}
+
+.timer-arc {
+  fill: none;
+  stroke: #3d9e8c;
+  stroke-width: 12;
+  stroke-linecap: round;
+  transition: stroke-dashoffset 1s linear;
+}
+
+.timer-ring-inner {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.session-timer {
+  display: flex;
+  align-items: center;
+  line-height: 1;
+  user-select: none;
+}
+
+.timer-adjust {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.timer-adjust-btn {
+  padding: 0.45rem 1.2rem;
+  border-radius: 999px;
+  border: 1.5px solid #3d9e8c;
+  background: transparent;
+  color: #1a3a35;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.timer-adjust-btn:hover {
+  background: #d4eeea;
+}
+
+.timer-mins,
+.timer-secs {
+  font-size: 5rem;
+  font-weight: 900;
+  color: #1a3a35;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.timer-colon {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #1a3a35;
+  padding: 0 0.15em;
+  line-height: 1;
+  margin-bottom: 0.15em;
+}
+
+/* ── Bottom controls ─────────────────────────────────────── */
+.session-controls {
+  position: fixed;
+  bottom: 2.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 0.75rem;
+  align-items: center;
+}
+
+.ctrl-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.4rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: background 0.15s, color 0.15s;
+}
+
+.ctrl-icon {
+  font-size: 0.85rem;
+}
+
+/* Pause – light pill */
+.ctrl-pause {
+  background: #ffffff;
+  color: #1a3a35;
+  border: 1.5px solid #b8d8d4;
+}
+
+.ctrl-pause:hover {
+  background: #cceae5;
+}
+
+/* Finish Early – teal pill */
+.ctrl-finish {
+  background: #3d9e8c;
+  color: #ffffff;
+}
+
+.ctrl-finish:hover {
+  background: #2e8070;
+}

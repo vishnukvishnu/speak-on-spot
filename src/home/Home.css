@@ -1,0 +1,337 @@
+/* ── Root layout ─────────────────────────────────────────── */
+.home-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #fff;
+  font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+}
+
+/* ── Navbar ──────────────────────────────────────────────── */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 2.5rem;
+  background: transparent;
+}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #1a3a35;
+  white-space: nowrap;
+}
+
+.brand-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  background: #3d9e8c;
+  border-radius: 50%;
+  font-size: 0.85rem;
+}
+
+.navbar-pill-group {
+  display: flex;
+  align-items: center;
+  background: #e8ede9;
+  border-radius: 999px;
+  padding: 0.3rem;
+  gap: 0.1rem;
+}
+
+.nav-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.5rem 1.2rem;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: #3a5a52;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+  white-space: nowrap;
+}
+
+.nav-pill:hover {
+  background: #d4e4e0;
+}
+
+.nav-pill.active {
+  background: #ffffff;
+  color: #1a3a35;
+  font-weight: 600;
+}
+
+.nav-pill-icon {
+  font-size: 0.85rem;
+}
+
+.avatar-btn {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 1px solid #b8d8d4;
+  background: #e6f4f2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.avatar-btn:hover {
+  background: #cceae5;
+}
+
+/* ── Main content ────────────────────────────────────────── */
+.home-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 6rem 1.5rem 2rem;
+  max-width: 860px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ── Category / dropdown row ─────────────────────────────── */
+.category-section {
+  align-self: center;
+  margin-bottom: 4rem;
+  display: flex;
+  gap: 0.75rem;
+  position: relative;
+  z-index: 20;
+}
+
+/* ── Dropdown ────────────────────────────────────────────── */
+.dropdown {
+  position: relative;
+}
+
+.dropdown-trigger {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1.5px solid #b8d8d4;
+  background: #ffffff;
+  color: #1a3a35;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+  white-space: nowrap;
+}
+
+.dropdown-trigger:hover,
+.dropdown-trigger.open {
+  border-color: #3d9e8c;
+  background: #f0faf8;
+}
+
+.dropdown-icon {
+  font-size: 0.95rem;
+}
+
+.dropdown-arrow {
+  font-size: 0.6rem;
+  opacity: 0.6;
+  margin-left: 0.1rem;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  min-width: 200px;
+  background: #ffffff;
+  border: 1px solid #d4e8e4;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+  padding: 0.4rem 0;
+  list-style: none;
+  margin: 0;
+  max-height: 320px;
+  overflow-y: auto;
+}
+
+.dropdown-item {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1rem;
+  font-size: 0.92rem;
+  color: #1a3a35;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.dropdown-item:hover {
+  background: #e6f4f2;
+}
+
+.dropdown-item.active {
+  font-weight: 600;
+  color: #1a3a35;
+}
+
+.dropdown-item-icon {
+  font-size: 1rem;
+  width: 1.4rem;
+  text-align: center;
+}
+
+.dropdown-check {
+  margin-left: auto;
+  color: #3d9e8c;
+  font-size: 0.9rem;
+}
+
+/* ── Topic carousel ──────────────────────────────────────── */
+@keyframes slot-up {
+  0%   { transform: translateY(0);     opacity: 1; }
+  30%  { transform: translateY(-28px); opacity: 0; }
+  31%  { transform: translateY(28px);  opacity: 0; }
+  100% { transform: translateY(0);     opacity: 1; }
+}
+
+.topic-section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+  overflow: hidden;
+}
+
+.topic-divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #d4e8e4;
+  margin: 0;
+}
+
+.topic-peek {
+  font-size: 1.05rem;
+  color: #aaaaaa;
+  text-align: center;
+  margin: 0;
+  padding: 1.5rem 1rem;
+  max-width: 560px;
+  line-height: 1.45;
+  cursor: pointer;
+  transition: color 0.2s;
+}
+
+.topic-peek:hover {
+  color: #666666;
+}
+
+.topic-text {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #000000;
+  text-align: center;
+  margin: 0;
+  padding: 2.5rem 1rem;
+  line-height: 1.3;
+  max-width: 640px;
+  transition: color 0.2s;
+}
+
+/* spinning state — animate all three rows */
+.topic-section.spinning .topic-peek,
+.topic-section.spinning .topic-text {
+  animation: slot-up 0.14s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+
+.topic-section.spinning .topic-peek--top {
+  animation-delay: 0s;
+}
+
+.topic-section.spinning .topic-text {
+  animation-delay: 0.05s;
+}
+
+.topic-section.spinning .topic-peek--bottom {
+  animation-delay: 0.1s;
+}
+
+/* ── Spin button ─────────────────────────────────────────── */
+.spin-wrap {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 3rem;
+}
+
+.btn-outline.spin-btn {
+  padding: 1rem 2.6rem;
+  font-size: 1rem;
+  background: #ffffff;
+}
+
+/* ── Shared btn base ─────────────────────────────────────── */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.7rem 1.6rem;
+  border-radius: 999px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1.5px solid #3d9e8c;
+  color: #3d9e8c;
+}
+
+.btn-outline:hover {
+  background: #e6f4f2;
+}
+
+.btn-icon { font-size: 1rem; }
+.btn-arrow { font-size: 1rem; }
+.spin-icon { display: inline-block; }
+
+/* ── Bottom action bar ───────────────────────────────────── */
+.bottom-bar {
+  padding: 0.85rem 1.5rem;
+  margin-top: 120px;
+  margin-bottom: 150px;
+}
+
+.bottom-bar-inner {
+  max-width: 860px;
+  margin: 100px auto 0;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-wrap: nowrap;
+}
+
+.bottom-bar-inner .btn-start-now {
+  width: auto;
+  padding: 0.75rem 2rem;
+  flex-shrink: 0;
+  white-space: nowrap;
+}

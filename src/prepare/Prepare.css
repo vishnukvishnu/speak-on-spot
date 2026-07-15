@@ -1,0 +1,237 @@
+/* ── Root ────────────────────────────────────────────────── */
+.prepare-root {
+  min-height: 100vh;
+  background: #f0f6f5;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  font-family: -apple-system, 'Segoe UI', system-ui, sans-serif;
+  position: relative;
+}
+
+/* ── Floating help ───────────────────────────────────────── */
+.prepare-help {
+  position: fixed;
+  bottom: 2rem;
+  right: 2rem;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1.5px solid #b8d8d4;
+  background: #ffffff;
+  color: #2a6b62;
+  font-size: 0.9rem;
+  font-weight: 700;
+  cursor: pointer;
+  z-index: 100;
+}
+
+.prepare-help:hover {
+  background: #cceae5;
+}
+
+/* ── Main content ────────────────────────────────────────── */
+.prepare-main {
+  width: 100%;
+  max-width: 660px;
+  padding: 4rem 1.5rem 5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0;
+}
+
+/* ── Back button ─────────────────────────────────────────── */
+.prepare-back {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  color: #4a7a72;
+  font-size: 0.9rem;
+  cursor: pointer;
+  margin-bottom: 2.5rem;
+  padding: 0;
+}
+
+.prepare-back:hover {
+  color: #1a3a35;
+}
+
+/* ── Label row ───────────────────────────────────────────── */
+.prepare-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: #4a7a72;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.prepare-category-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  background: #e6f4f2;
+  border: 1px solid #b8d8d4;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: #2a5a52;
+  text-transform: none;
+  letter-spacing: 0;
+}
+
+.pcb-icon {
+  font-size: 0.7rem;
+}
+
+/* ── Topic heading ───────────────────────────────────────── */
+.prepare-topic {
+  font-size: 2rem;
+  font-weight: 900;
+  color: #1a3a35;
+  text-align: center;
+  line-height: 1.3;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Countdown ───────────────────────────────────────────── */
+.prepare-countdown {
+  line-height: 1;
+  margin-bottom: 0.5rem;
+}
+
+.countdown-number {
+  font-size: 7rem;
+  font-weight: 900;
+  color: #1a3a35;
+  display: block;
+}
+
+.countdown-zero {
+  font-size: 5rem;
+  font-weight: 900;
+  color: #7ec4ba;
+  display: block;
+}
+
+.countdown-label {
+  font-size: 0.9rem;
+  color: #4a7a72;
+  margin-bottom: 2.5rem;
+}
+
+/* ── Duration + Prep Time cards ──────────────────────────── */
+.prepare-cards {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  margin-bottom: 1.25rem;
+}
+
+.prepare-card--full {
+  flex: 1 1 100%;
+}
+
+.prepare-card {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.card-title {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #1a3a35;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 0;
+}
+
+.card-icon {
+  font-size: 0.9rem;
+}
+
+.pill-row {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.pill {
+  padding: 0.35rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid #b8d8d4;
+  background: #e6f4f2;
+  color: #2a5a52;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.12s, border-color 0.12s;
+}
+
+.pill:hover {
+  background: #cceae5;
+}
+
+.pill--active {
+  background: #3d9e8c;
+  border-color: #3d9e8c;
+  color: #ffffff;
+}
+
+/* ── Quick Notes card ────────────────────────────────────── */
+.prepare-notes-card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.1rem 1.25rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-bottom: 2rem;
+}
+
+.notes-textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 0.95rem;
+  color: #2a5a52;
+  background: transparent;
+  font-family: inherit;
+  line-height: 1.6;
+}
+
+.notes-textarea::placeholder {
+  color: #9acdc6;
+}
+
+/* ── Start Speaking Now CTA ──────────────────────────────── */
+.btn-start-now {
+  width: 100%;
+  padding: 1rem;
+  background: #3d9e8c;
+  color: #ffffff;
+  border: none;
+  border-radius: 999px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.01em;
+  transition: background 0.15s;
+}
+
+.btn-start-now:hover {
+  background: #2e8070;
+}
